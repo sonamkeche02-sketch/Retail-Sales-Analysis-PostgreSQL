@@ -17,10 +17,6 @@ and monthly revenue trends.
 - Total units sold: 2514
 - Average transaction value: Rs.456
 
-**Observation:**
-Summarize the overall sales performance
-based on these results.
-
 ## 3. Product Category Insights
 
 - Highest revenue-generating category:Electronics(Rs. 156905)
@@ -28,52 +24,41 @@ based on these results.
 - Category with highest sales contribution: Clothing(351)
 
 **Observation:**
-Explain which product categories contribute
-most to overall revenue.
+Among three Product categories Electronics is performing well with contributing most to overall revenue but Beauty category comparatively lagging in revenue generation which needs additional business attention.
 
 ## 4. Monthly and Quarterly Insights
 
-- Highest revenue month: [Add result]
-- Lowest revenue month: [Add result]
-- Top three revenue-generating months: [Add results]
-- Highest revenue quarter: [Add result]
+- Highest revenue month: May(Rs.53150)
+- Lowest revenue month: September(Rs.23620)
+- Top three revenue-generating months: May,October,December
+- Highest revenue quarter: Q4(Rs.126190)
 
 **Observation:**
-Describe the monthly and quarterly sales trends.
+May is highest revenue generating month and September is lowest one but May comes under Q2 which is second highest revenue generating quarter and September comes under Q3 which is lowest performing quarter. And this observation directs to focus on increasing monthly revenue to increase overall quarterly revenue
 
 ## 5. Customer Analysis Insights
 
-- Revenue by gender: [Add result]
-- Highest revenue age group: [Add result]
-- Average customer age by category: [Add result]
+- Revenue by gender: Female-Rs.232840 and Male-Rs.223160
+- Highest revenue age group: Matured Customers(Rs.100690)
+- Average customer age by category: Electronics-42, Clothing-42, Beauty-40
 
 **Observation:**
-Explain customer purchasing patterns
-based on age group and gender.
+Female customers are purchasing most , so need to focus on increasing male customers. Matured age-group is spending more with average age between 40 to 42.
 
 ## 6. Advanced SQL Insights
 
-- Top-performing product category: [Add result]
-- Highest revenue month by category: [Add result]
-- Number of transactions above average: [Add result]
-- Running revenue trend: [Add result]
+- Top-performing product category: Electronics
+- Highest revenue month by category:May
+- Number of transactions above average: 350
 
 **Observation:**
-Summarize findings from CTEs, subqueries,
-ranking functions and window functions.
+From above insight it is clear that only 350 out off 1000 transactions are getting above average revenue. This needs serious business focus to increase revenue performance by analyzing customer behaviour based on gender, age-group and other related factors.
 
 ## 7. Business Recommendations
 
-1. Focus on improving sales in lower-performing
-   product categories.
-2. Identify successful months and investigate
-   factors contributing to higher revenue.
-3. Study purchasing patterns across customer
-   age groups.
-4. Monitor monthly revenue to track business
-   performance.
-5. Use transaction value analysis to understand
-   customer spending behavior.
+1. Focus on improving sales in product category of Beauty.
+2. As Matured Age-group customers are spending most the focus will be to increase sales better performing product categories in this age-group.
+3. Increasing Customer numbers who can spend above average by analyzing their behaviour across categories and time-period.
 
 ## 8. Conclusion
 
